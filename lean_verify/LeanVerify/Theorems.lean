@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms supersymmetry_partner_key_reentrancy_blocked
+#print axioms supersymmetry_partner_key_underpaid_rejected
+#print axioms supersymmetry_partner_key_zero_owner_rejected
+#print axioms supersymmetry_partner_key_mint_preserves_cap
+#print axioms supersymmetry_partner_key_mint_conserves_supply_diff
+end LeanVerify
